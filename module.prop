@@ -1,0 +1,6 @@
+id=k70pro_force120
+name=K70Pro 全局 120Hz 强制
+version=v1.2
+versionCode=120
+author=WorkBuddy
+description=锁定 1440x3200@120Hz：关闭 SurfaceFlinger 内容感知降频、触摸/空闲计时降频，并由守护进程持续自愈。已在 K70 Pro (manet) / HyperOS 3.0.306 实测。
