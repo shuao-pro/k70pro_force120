@@ -2,6 +2,8 @@
 
 Redmi K70 Pro（`manet` / 23117RK66C）在 HyperOS 3 上把屏幕钉死在 1440×3200@120Hz 的 Magisk / KernelSU 模块。
 
+**[下载最新版 zip](https://github.com/shuao-pro/k70pro_force120/releases/latest)**
+
 视频播放、静态画面、触摸空闲、第三方工具都会让 MIUI 把刷新率压回 60Hz。这个模块从 SurfaceFlinger 层关掉这些降频逻辑，并用守护进程兜底，防止被系统或其他 root 工具改回去。
 
 ## 实测环境
